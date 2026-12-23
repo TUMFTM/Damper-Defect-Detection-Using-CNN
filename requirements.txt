@@ -33,9 +33,9 @@ Markdown==2.6.11
 MarkupSafe==1.0
 matplotlib==2.2.2
 matplotlib2tikz==0.6.17
-mistune==2.0.3
+mistune==3.3.4
 nbconvert==5.3.1
-mistune==0.8.3
+mistune==3.3.4
 nbconvert==7.16.6
 nbformat==4.4.0
 networkx==2.1
